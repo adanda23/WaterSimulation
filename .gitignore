@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+*.out
+water_sim
+
+# CMake build directory
+build/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
